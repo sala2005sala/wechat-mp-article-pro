@@ -1,5 +1,5 @@
 ---
-name: wechat-mp-article
+name: wechat-mp-article-pro
 description: 微信公众号推文创作。把一句话选题写成可直接粘进公众号后台的图文成稿——含内容方法论（10 类品类打法、去 AI 味、图文穿插）与粘贴兼容的行内样式排版，产出 HTML 预览稿。触发词：公众号 / 微信推文 / mp 图文 / 公众号排版 / 公众号发文 / 写推送 / 微信文章。
 ---
 
@@ -258,7 +258,7 @@ new-article.sh 建目录 → 写 body.html → inject-content.sh 注入 → 交�
 bash <skill-dir>/scripts/new-article.sh <slug> <work-dir>
 ```
 
-- `<skill-dir>`：本 skill 所在目录（`.trae/skills/wechat-mp-article`）
+- `<skill-dir>`：本 skill 所在目录（`.trae/skills/wechat-mp-article-pro`）
 - `<slug>`：推文 slug（小写英文/数字/连字符，例：`fake-intelligence-2026`）
 - `<work-dir>`：工作目录（**始终用 `/workspace`**）
 
